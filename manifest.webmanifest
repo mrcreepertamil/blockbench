@@ -1,36 +1,18 @@
 {
 	"$schema": "https://raw.githubusercontent.com/SchemaStore/schemastore/master/src/schemas/json/web-manifest.json",
-	"short_name": "Blockbench",
-	"name": "Blockbench",
+	"short_name": "Bedrock Studio",
+	"name": "Bedrock Studio Model Maker",
 	"icons": [
 		{
-			"src": "favicon.png",
-			"type": "image/png",
-			"sizes": "128x128"
-		},
-		{
-			"src": "icon.png",
-			"type": "image/png",
-			"sizes": "1024x1024"
-		},
-		{
-			"src": "icon_maskable.png",
-			"type": "image/png",
-			"sizes": "256x256",
-			"purpose": "maskable"
-		}
-	],
-	"screenshots": [
-		{
-			"src": "content/front_page_app.png",
-			"sizes": "1920x1040",
-			"type": "image/png",
-			"label": "Blockbench Interface"
+			"src": "favicon-bs.svg",
+			"type": "image/svg+xml",
+			"sizes": "any",
+			"purpose": "any maskable"
 		}
 	],
 	"start_url": "./index.html",
-	"background_color": "#21252b",
-	"theme_color": "#3e90ff",
+	"background_color": "#121418",
+	"theme_color": "#17221b",
 	"display": "standalone",
 	"display_override": ["window-controls-overlay"]
 }
