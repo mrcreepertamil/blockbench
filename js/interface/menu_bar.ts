@@ -600,17 +600,11 @@ export const MenuBar = {
 			new MenuSeparator('search'),
 			{name: 'menu.help.search_action', description: BarItems.action_control.description, keybind: BarItems.action_control.keybind, id: 'search_action', icon: 'search', click: ActionControl.select},
 			new MenuSeparator('links'),
-			{name: 'menu.help.quickstart', id: 'quickstart', icon: 'fas.fa-directions', click: () => {
-				Blockbench.openLink('https://blockbench.net/quickstart/');
+			{name: 'Bedrock Studio GitHub', id: 'bedrock_studio_github', icon: 'fab.fa-github', click: () => {
+				Blockbench.openLink('https://github.com/mrcreepertamil/Bedrock-Studio');
 			}},
-			{name: 'menu.help.discord', id: 'discord', icon: 'fab.fa-discord', condition: () => (!settings.classroom_mode.value), click: () => {
-				Blockbench.openLink('http://discord.blockbench.net');
-			}},
-			{name: 'menu.help.wiki', id: 'wiki', icon: 'menu_book', click: () => {
-				Blockbench.openLink('https://blockbench.net/wiki/');
-			}},
-			{name: 'menu.help.report_issue', id: 'report_issue', icon: 'bug_report', click: () => {
-				Blockbench.openLink('https://github.com/JannisX11/blockbench/issues');
+			{name: 'Report a Bedrock Studio issue', id: 'bedrock_studio_issue', icon: 'bug_report', click: () => {
+				Blockbench.openLink('https://github.com/mrcreepertamil/Bedrock-Studio/issues');
 			}},
 			new MenuSeparator('backups'),
 			'view_backups',
