@@ -3,9 +3,9 @@ import VersionUtil from '../util/version_util'
 BARS.defineActions(() => {
 	new Action('about_window', {
 		name: tl('dialog.settings.about') + '...',
-		description: `Blockbench ${Blockbench.version}`,
+		description: `Bedrock Studio Model Maker ${Blockbench.version}`,
 		icon: 'info',
-		category: 'blockbench',
+		category: 'bedrock_studio',
 		click: function () {
 			const data = {
 				isApp,
@@ -48,45 +48,22 @@ BARS.defineActions(() => {
 					data() {return data},
 					template: `
 						<div>
-							<div class="blockbench_logo" id="about_page_title">
-								<img src="assets/logo_text_white.svg" alt="Blockbench" width="340px">
+							<div class="bedrock-studio-about-brand" id="about_page_title">
+								<span class="bedrock-studio-mark" aria-hidden="true">BS</span>
+								<strong>BEDROCK STUDIO</strong>
+								<small>MODEL MAKER</small>
 							</div>
 							<p>Version <span>{{ version_label }}</span></p>
 
 							<div class="socials">
-								<a class="open-in-browser" href="https://blockbench.net">
-									<i class="icon icon-blockbench_inverted" style="transform: scale(1.3);"></i>
-									<label>Website</label>
-								</a>
-								<a class="open-in-browser" href="https://bsky.app/profile/blockbench.net">
-									<i class="icon fab fa-bluesky"></i>
-									<label>Bluesky</label>
-								</a>
-								<a class="open-in-browser" href="https://twitter.com/blockbench">
-									<i class="icon fab fa-twitter"></i>
-									<label>Twitter</label>
-								</a>
-								<a class="open-in-browser" href="http://discord.blockbench.net">
-									<i class="icon fab fa-discord"></i>
-									<label>Discord</label>
-								</a>
-								<a class="open-in-browser" href="https://youtube.com/Blockbench3D">
-									<i class="icon fab fa-youtube"></i>
-									<label>YouTube</label>
-								</a>
-								<a class="open-in-browser" href="https://github.com/JannisX11/blockbench">
+								<a class="open-in-browser" href="https://github.com/mrcreepertamil/Bedrock-Studio">
 									<i class="icon fab fa-github"></i>
-									<label>GitHub</label>
-								</a>
-								<a class="open-in-browser" href="https://blockbench.net/wiki">
-								<i class="icon material-icons">menu_book</i>
-									<label>Wiki</label>
+									<label>Bedrock Studio GitHub</label>
 								</a>
 							</div>
 
-							<p>Created by Jannis Petersen</p>
-							<p style="color: var(--color-subtle_text);">A free and open-source low-poly model editor. To make 3D art easy and accessible for everyone.
-								For all who enjoy stylized 3D art. For game developers, students, content creators, and for the Minecraft community.</p>
+							<p>A Minecraft Bedrock modeling workspace, integrated into Bedrock Studio.</p>
+							<p style="color: var(--color-subtle_text);">The 3D modeling engine is based on Blockbench, created by Jannis X11 and its contributors. This modified version retains the upstream open-source licence and attribution.</p>
 
 							<h4>SPECIAL THANKS TO</h4>
 							<ul class="multi_column_list special_thanks_mentions">
@@ -99,7 +76,7 @@ BARS.defineActions(() => {
 								<li>Ewan Howell and Lukas</li>
 								<li>SirBenet</li>
 								<li>Sultan Taha and Kanno</li>
-								<li>The Blockbench Community</li>
+								<li>Upstream Blockbench contributors</li>
 							</ul>
 
 							<h4>FRAMEWORKS, LIBRARIES, AND ICONS</h4>
@@ -136,8 +113,8 @@ BARS.defineActions(() => {
 								<li><a class="open-in-browser" href="https://github.com/JannisX11/wintersky">Wintersky</a></li>
 							</ul>
 
-							<p style="margin-top: 20px">Released under the <a class="open-in-browser" href="https://github.com/JannisX11/blockbench/blob/master/LICENSE.MD">GPL 3.0 license</a></p>
-							<p><a class="open-in-browser" href="https://www.blockbench.net/privacy-policy">Privacy Policy</a></p>
+							<p style="margin-top: 20px">Released under the <a class="open-in-browser" href="https://github.com/mrcreepertamil/blockbench/blob/master/LICENSE.MD">GPL 3.0 license</a></p>
+							
 
 						</div>`
 				}
