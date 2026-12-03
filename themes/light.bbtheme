@@ -12,11 +12,11 @@ body {
 	--color-elevated: #ffffff;
 	--color-button: #d5d5d5;
 	--color-bright_ui: #ffffff;
-	--color-accent: #579eff;
+	--color-accent: #83d46b;
 	--color-frame: #d7d7d7;
 	--color-text: #343437;
 	--color-light: #111111;
-	--color-accent_text: #000006;
+	--color-accent_text: #142017;
 	--color-bright_ui_text: #000006;
 	--color-subtle_text: #6b6d72;
 	--color-grid: #b0b2b8;
