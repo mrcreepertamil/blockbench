@@ -8,7 +8,8 @@
 	<meta name="color-scheme" content="dark">
 	<meta name="robots" content="noindex">
 	<link rel="manifest" href="manifest.webmanifest">
-	<link rel="icon" href="favicon-bs.svg" type="image/svg+xml" />	<link rel="stylesheet" href="css/w3.css">
+	<link rel="icon" href="favicon-bs.svg" type="image/svg+xml" />
+	<link rel="stylesheet" href="css/w3.css">
 	<link rel="stylesheet" href="css/jquery-ui.min.css">
 	<link rel="stylesheet" href="css/fontawesome.css">
 	<link rel="stylesheet" href="css/spectrum.css">
@@ -29,6 +30,14 @@
 		if (localStorage.getItem('theme')) {
 			try {
 				stored_theme = JSON.parse(localStorage.getItem('theme'));
+				if (stored_theme.colors) {
+					const old_accents = ['#3e90ff', '#579eff', '#1b71d9'];
+					if (old_accents.includes(stored_theme.colors.accent?.toLowerCase())) {
+						stored_theme.colors.accent = '#83d46b';
+						stored_theme.colors.accent_text = '#142017';
+						localStorage.setItem('theme', JSON.stringify(stored_theme));
+					}
+				}
 				let dark_color = stored_theme.colors.dark;
 				if (dark_color) {
 					document.getElementById('theme_css').textContent = `@layer theme {body {--color-dark: ${dark_color};}};`
